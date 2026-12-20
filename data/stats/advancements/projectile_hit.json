@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": { "type": { "tags": [{ "id": "minecraft:is_projectile", "expected": true }] } }
+      }
+    }
+  },
+  "rewards": { "function": "stats:hooks/projectile" }
+}

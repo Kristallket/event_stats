@@ -1,0 +1,4 @@
+{
+  "criteria": { "req": { "trigger": "minecraft:recipe_crafted" } },
+  "rewards": { "function": "stats:hooks/craft" }
+}
