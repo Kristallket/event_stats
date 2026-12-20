@@ -96,7 +96,7 @@ advancement revoke @a only stats:kill_passive
 advancement revoke @a only stats:projectile_hit
 
 clear @a minecraft:written_book{stats_book:1b}
-# Добавьте в конец reset.mcfunction перед tellraw:
+ 
 tag @a remove win_01
 tag @a remove win_02
 tag @a remove win_03
