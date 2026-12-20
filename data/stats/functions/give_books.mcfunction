@@ -1,4 +1,4 @@
-# 1. Создаём временные заглушки для номинаций без победителей
+# 1. Временные заглушки для номинаций без победителей
 execute unless entity @a[tag=win_01] run summon minecraft:marker 0 0 0 {CustomName:'{"text":"— (нет кандидатов)"}',Tags:["st_stub","win_01"]}
 execute unless entity @a[tag=win_02] run summon minecraft:marker 0 0 0 {CustomName:'{"text":"— (нет кандидатов)"}',Tags:["st_stub","win_02"]}
 execute unless entity @a[tag=win_03] run summon minecraft:marker 0 0 0 {CustomName:'{"text":"— (нет кандидатов)"}',Tags:["st_stub","win_03"]}
